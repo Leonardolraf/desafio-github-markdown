@@ -81,9 +81,9 @@
 - **Operador de Computador** – SENAC – *Excel, Word, PowerPoint*  
 - **Python** – Hashtag Treinamentos – *Excel, Word, PowerPoint, Power BI, Python*  
 - **Python** – Udemy – *Do básico ao avançado*  
-- **Oracle APEX** – Udemy – *Do básico ao avançado* (Cursando)  
+- **Oracle APEX** – Udemy – *Do básico ao avançado*
 - **Jornada Tech: Programe a sua própria IA** – EBAC – *Programando inteligência artificial*  
-- **Power BI** – Udemy – *Do básico ao avançado* (Cursando)  
+- **Power BI** – Udemy – *Do básico ao avançado* 
 - **Gestão Profissional** – IFP – *Gestão Profissional*  
 
 ---
@@ -150,9 +150,9 @@
 - **Computer Operator** – SENAC – *Excel, Word, PowerPoint*  
 - **Python** – Hashtag Treinamentos – *Excel, Word, PowerPoint, Power BI, Python*  
 - **Python** – Udemy – *From basics to advanced*  
-- **Oracle APEX** – Udemy – *From basics to advanced* (In progress)  
+- **Oracle APEX** – Udemy – *From basics to advanced*
 - **Tech Journey: Build Your Own AI** – EBAC – *Artificial Intelligence Programming*  
-- **Power BI** – Udemy – *From basics to advanced* (In progress)  
+- **Power BI** – Udemy – *From basics to advanced*
 - **Professional Management** – IFP – *Professional Management*  
 
 ---
